@@ -1,5 +1,5 @@
-## Hi there 👋
-
+- Currently working on Advent Of Code 2025 for practice
+- Currently learning C, while studying Computer Engineering in Politecnico di Torino  
 <!--
 **Aart0/Aart0** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
